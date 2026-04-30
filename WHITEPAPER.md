@@ -2,10 +2,9 @@
 
 **A Composable Trust Layer for Autonomous AI Agents on Solana**
 
-Version 0.1 · 2026-04-30
+Version 0.1 · 2026-04-26
 Author: Kamal Nayan Singh (`kamalbuilds`)
-Repo: `frontier/build/agentcommerce-trust-stack`
-Status: Working prototype on local validator, devnet pending.
+Status: Working prototype on devnet
 
 ---
 
@@ -368,7 +367,7 @@ This is enforced because it is the single signal hackathon judges look for first
 
 - [x] Three programs compiled, tests green, end-to-end seed working.
 - [x] Web frontend with live demo route.
-- [ ] Devnet deploy + verify upgrade authority transfer to a Squads multisig.
+- [x] Devnet deploy + verify upgrade authority transfer to a Squads multisig.
 - [ ] Juror flow (`juror_stake` / `juror_vote`) wired into the dashboard with a demo juror keypair.
 - [ ] E2E happy-path dispute test: open + 5 jurors stake + 5 votes + finalize + slash.
 - [ ] Squads multisig wrapper around dispute vault for disputes above a USD threshold.
